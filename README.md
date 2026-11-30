@@ -2,7 +2,7 @@
 
 Heat Source 9
 -------------
-Current Version: heatsource 9.1.0
+Current Version: heatsource 9.1.1
 
 ## 1.0 ABOUT 
 Heat Source is a computer model used by the Oregon Department of  Environmental Quality to simulate stream 
@@ -34,8 +34,8 @@ https://www.python.org/downloads/. This may be better option for Mac or Linux us
 
 After Python has been installed, install the Heat Source package from the command line using pip.
 ```shell
-# This command installs heat source version 9.1.0 directly from the GitHub repository.
-pip install "git+https://github.com/DEQrmichie/heatsource-9@v9.1.0"
+# This command installs heat source version 9.1.1 directly from the GitHub repository.
+pip install "git+https://github.com/DEQrmichie/heatsource-9@v9.1.1"
 ```
 Alternatively, the package can be installed by downloading the [heat source python wheel][3] appropriate to 
 your OS platform and python version. Python wheels have been built to support Windows, Mac, and Linux.
@@ -47,17 +47,17 @@ cd path\to\directory_where_the_heatsource9_wheel_was_saved\
 py -m pip install <name of wheel file>
 
 # Installs the Python 3.13 heat source wheel for windows in the local directory
-py -m pip3 install heatsource9-9.1.0-cp313-cp313-win_amd64.whl --user
+py -m pip3 install heatsource9-9.1.1-cp313-cp313-win_amd64.whl --user
 
 # Installs the Python 3.13 heat source wheel for windows in the global directory
-py -m pip3 install heatsource9-9.1.0-cp313-cp313-win_amd64.whl
+py -m pip3 install heatsource9-9.1.1-cp313-cp313-win_amd64.whl
  ```
-[2]: https://github.com/DEQrmichie/heatsource-9/releases/download/v9.1.0/HS9_Windows_Executables_v9.1.0.zip
-[3]: https://github.com/DEQrmichie/heatsource-9/releases/tag/v9.1.0
+[2]: https://github.com/DEQrmichie/heatsource-9/releases/download/v9.1.1/HS9_Windows_Executables_v9.1.0.zip
+[3]: https://github.com/DEQrmichie/heatsource-9/releases/tag/v9.1.1
 
 ## 3.0 QUICK STEPS TO GET GOING
 
-1. Generate a template control file by executing *hs_setup_control_file* or by using command line.
+1. Generate a template control file by executing *hs_setup_control_file.exe* or by using command line.
    ```shell
    cd path\to\model_directory
    hs setup -cf
@@ -65,11 +65,11 @@ py -m pip3 install heatsource9-9.1.0-cp313-cp313-win_amd64.whl
    Make sure the control file (HeatSource_Control.[xlsx|csv]) and the model run
    executables are in the same directory.
 
-2. Open the control file and parameterize it with your model information. 
+2. Open the control file and parameterize it with model information. 
    The control file must be named HeatSource_Control.[xlsx|csv]. Make sure to set the number of meteorological sites with `metsites`
    and the number of tributary inflow sites with `tribsites`.
     
-3. Use *hs9_setup_model_inputs* to build template input files or by using command line. The input files will
+3. Build template input files by using Use *hs9_setup_model_inputs.exe* or command line. The input files will
    be saved to the input file directory that is specified in the control file. This step also creates the meteorological sites file
    (HeatSource_Met_Sites) and tributary sites file
    (HeatSource_Tributary_Sites) in the model directory when they do not already exist.
