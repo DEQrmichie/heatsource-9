@@ -11,6 +11,8 @@ at Oregon State University in the Departments of Bioresource Engineering and Civ
 it has grown and changed significantly. Oregon DEQ currently maintains the Heat Source methodology and computer 
 programming. Appropriate model use and application are the sole responsibility of the user. 
 
+Heat Source 9 user manual is available upon request and will be posted soon.
+
 Heat Source 7-8 and user manual: 
 http://www.oregon.gov/deq/wq/tmdls/Pages/TMDLs-Tools.aspx
 
